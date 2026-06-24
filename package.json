@@ -1,0 +1,28 @@
+{
+  "name": "social-media-agent",
+  "version": "2.0.0",
+  "description": "Social Media Agent — সব platform থেকে posts collect করো",
+  "main": "dist/agent.js",
+  "scripts": {
+    "start": "npx ts-node src/agent.ts --run-now",
+    "schedule": "npx ts-node src/agent.ts --schedule",
+    "dev": "npx ts-node src/agent.ts --run-now"
+  },
+  "dependencies": {
+    "playwright": "^1.41.2",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "rss-parser": "^3.13.0",
+    "dotenv": "^16.4.4",
+    "winston": "^3.11.0",
+    "minimist": "^1.2.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.11.16",
+    "@types/node-cron": "^3.0.11",
+    "@types/minimist": "^1.2.5",
+    "ts-node": "^10.9.2"
+  }
+}
